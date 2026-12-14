@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتب البيان للاستشارات الهندسية | تصميم وإشراف وتخطيط</title>
+<meta name="description" content="مكتب البيان للاستشارات الهندسية: تصميم معماري وإنشائي، إشراف على التنفيذ، تخطيط عمراني، ودراسات جدوى للمشروعات السكنية والتجارية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f2233;
+    --ink-soft:#43566a;
+    --line:#e2e8ef;
+    --paper:#ffffff;
+    --paper-2:#f6f8fb;
+    --brand:#0d5c63;
+    --brand-2:#12857f;
+    --gold:#c8a15a;
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:min(1140px,92%);margin-inline:auto}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(1.2) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:24px;height:76px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.2px}
+  .logo .mark{
+    width:40px;height:40px;border-radius:12px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-size:18px;
+  }
+  nav.main{margin-inline-start:auto;display:flex;gap:26px;font-weight:500;font-size:15.5px;color:var(--ink-soft)}
+  nav.main a:hover{color:var(--brand)}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:13px 26px;border-radius:999px;font-weight:700;font-size:15.5px;
+    border:1px solid transparent;cursor:pointer;transition:.2s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff}
+  .btn-primary:hover{background:#0a4a50;transform:translateY(-1px)}
+  .btn-ghost{border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+  .menu-toggle{display:none;background:none;border:0;font-size:26px;color:var(--ink);cursor:pointer}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 500px at 85% -10%, rgba(18,133,127,.18), transparent 60%),
+      radial-gradient(700px 400px at 5% 10%, rgba(200,161,90,.16), transparent 60%),
+      var(--paper-2);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;
+    padding:86px 0 92px;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);color:var(--brand);
+    padding:7px 16px;border-radius:999px;font-size:13.5px;font-weight:700;margin-bottom:22px;
+  }
+  h1{font-size:clamp(30px,4vw,48px);line-height:1.35;margin:0 0 20px;font-weight:800;letter-spacing:-.3px}
+  h1 span{color:var(--brand)}
+  .lead{font-size:18px;color:var(--ink-soft);margin:0 0 32px;max-width:52ch}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+  .stats{display:flex;gap:40px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+  .stat b{display:block;font-size:26px;font-weight:800;color:var(--brand)}
+  .stat span{font-size:14px;color:var(--ink-soft)}
+
+  /* ---------- hero art ---------- */
+  .art{
+    position:relative;border-radius:26px;overflow:hidden;
+    aspect-ratio:4/3.4;
+    background:linear-gradient(160deg,#0f2233,#123f4a 55%,#0d5c63);
+    box-shadow:0 30px 60px -30px rgba(15,34,51,.55);
+  }
+  .art .grid-lines{
+    position:absolute;inset:0;
+    background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),
+                     linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);
+    background-size:38px 38px;
+    mask-image:linear-gradient(to bottom,#000,transparent 85%);
+  }
+  .art svg{position:absolute;inset:0;width:100%;height:100%}
+  .art .tag{
+    position:absolute;background:rgba(255,255,255,.94);color:var(--ink);
+    border-radius:14px;padding:12px 16px;font-size:13px;font-weight:700;
+    box-shadow:0 12px 30px -14px rgba(0,0,0,.5);
+  }
+  .art .tag small{display:block;font-weight:500;color:var(--ink-soft);font-size:11.5px}
+  .tag-1{top:26px;right:26px}
+  .tag-2{bottom:26px;left:26px}
+
+  /* ---------- sections ---------- */
+  section{padding:88px 0}
+  .section-head{max-width:640px;margin-bottom:48px}
+  .section-head .kicker{color:var(--brand);font-weight:700;font-size:14px;letter-spacing:.4px;margin-bottom:10px}
+  h2{font-size:clamp(24px,3vw,34px);margin:0 0 14px;font-weight:800;letter-spacing:-.2px}
+  .section-head p{margin:0;color:var(--ink-soft);font-size:16.5px}
+
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 24px;transition:.22s ease;
+  }
+  .card:hover{border-color:#c9d7e2;transform:translateY(-4px);box-shadow:0 22px 40px -30px rgba(15,34,51,.5)}
+  .card .ico{
+    width:48px;height:48px;border-radius:14px;display:grid;place-items:center;
+    background:#eef6f5;color:var(--brand);margin-bottom:18px;
+  }
+  .card h3{margin:0 0 8px;font-size:17.5px;font-weight:700}
+  .card p{margin:0;color:var(--ink-soft);font-size:14.5px}
+
+  /* ---------- projects ---------- */
+  .projects{background:var(--paper-2);border-block:1px solid var(--line)}
+  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .work{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;transition:.22s ease;
+  }
+  .work:hover{transform:translateY(-4px);box-shadow:0 26px 46px -32px rgba(15,34,51,.55)}
+  .work .thumb{height:180px;position:relative}
+  .work:nth-child(1) .thumb{background:linear-gradient(135deg,#0d5c63,#1d8f86)}
+  .work:nth-child(2) .thumb{background:linear-gradient(135deg,#243b53,#4a6b86)}
+  .work:nth-child(3) .thumb{background:linear-gradient(135deg,#8a6a35,#c8a15a)}
+  .work .thumb span{
+    position:absolute;inset:auto 16px 14px auto;background:rgba(255,255,255,.92);
+    color:var(--ink);font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;
+  }
+  .work .body{padding:22px}
+  .work h3{margin:0 0 8px;font-size:17px}
+  .work p{margin:0;color:var(--ink-soft);font-size:14px}
+
+  /* ---------- why ---------- */
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .why ul{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+  .why li{display:flex;gap:14px;align-items:flex-start}
+  .why li .tick{
+    flex:0 0 26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;
+    display:grid;place-items:center;font-size:14px;margin-top:3px;
+  }
+  .why li b{display:block;font-size:16px;margin-bottom:2px}
+  .why li p{margin:0;color:var(--ink-soft);font-size:14.5px}
+  .quote{
+    background:var(--ink);color:#eaf1f5;border-radius:22px;padding:44px 40px;
+    position:relative;overflow:hidden;
+  }
+  .quote::after{
+    content:"";position:absolute;inset:auto -40px -80px auto;width:240px;height:240px;
+    background:radial-gradient(circle,rgba(200,161,90,.35),transparent 65%);
+  }
+  .quote p{font-size:19px;line-height:1.85;margin:0 0 22px}
+  .quote .who{font-size:14px;color:#a9bcc9}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--paper-2);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  form{display:grid;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{font-size:13.5px;font-weight:700;display:block;margin-bottom:6px}
+  input,select,textarea{
+    width:100%;font-family:inherit;font-size:15px;color:var(--ink);
+    padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;
+  }
+  input:focus,select:focus,textarea:focus{outline:2px solid rgba(13,92,99,.25);border-color:var(--brand)}
+  textarea{min-height:110px;resize:vertical}
+  .info{display:grid;gap:18px;align-content:start}
+  .info .item{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .info .item .ico{color:var(--brand);flex:0 0 22px;margin-top:2px}
+  .info .item b{display:block;font-size:14.5px}
+  .info .item span{font-size:14px;color:var(--ink-soft)}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--ink);color:#c6d3dd;padding:54px 0 30px;font-size:14.5px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:36px}
+  footer h4{color:#fff;font-size:15px;margin:0 0 14px}
+  footer a:hover{color:#fff}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#93a6b4}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:980px){
+    .hero-grid,.why,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .works{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav.main{display:none}
+    .menu-toggle{display:block;margin-inline-start:auto}
+    header .btn{display:none}
+  }
+  @media (max-width:560px){
+    .cards{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    .stats{gap:26px}
+    section{padding:64px 0}
+    .hero-grid{padding:56px 0 64px}
+    .foot-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <span class="mark">ب</span>
+      <span>مكتب البيان</span>
+    </a>
+    <nav class="main">
+      <a href="#services">خدماتنا</a>
+      <a href="#projects">أعمالنا</a>
+      <a href="#why">لماذا نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="btn btn-primary" href="#contact">اطلب استشارة</a>
+    <button class="menu-toggle" aria-label="القائمة" onclick="document.querySelector('nav.main').style.display='flex'">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">استشارات هندسية معتمدة</span>
+        <h1>من الفكرة إلى التسليم، <span>هندسة تُبنى على أرقام</span> لا على تقديرات.</h1>
+        <p class="lead">
+          نصمم ونشرف على المشروعات السكنية والتجارية، ونُخرج لوحات تنفيذية دقيقة وحصر كميات مضبوط،
+          حتى تعرف تكلفة مشروعك قبل أن تضع أول حجر.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">احصل على عرض سعر</a>
+          <a class="btn btn-ghost" href="#projects">استعرض أعمالنا</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>+120</b><span>مشروع منجز</span></div>
+          <div class="stat"><b>14</b><span>سنة خبرة</span></div>
+          <div class="stat"><b>98%</b><span>التزام بمواعيد التسليم</span></div>
+        </div>
+      </div>
+
+      <div class="art" aria-hidden="true">
+        <div class="grid-lines"></div>
+        <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid meet">
+          <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.4">
+            <path d="M60 250 L200 190 L340 250 L200 310 Z"/>
+            <path d="M60 250 L60 120 L200 60 L200 190"/>
+            <path d="M340 250 L340 120 L200 60"/>
+            <path d="M200 190 L340 120"/>
+            <path d="M60 120 L200 190"/>
+            <path d="M110 235 L110 150 M160 213 L160 128 M240 213 L240 128 M290 235 L290 150"/>
+            <path d="M130 100 L270 100" stroke="rgba(200,161,90,.9)" stroke-width="2"/>
+          </g>
+          <g fill="rgba(200,161,90,.85)">
+            <circle cx="60" cy="250" r="3.5"/><circle cx="340" cy="250" r="3.5"/>
+            <circle cx="200" cy="60" r="3.5"/><circle cx="200" cy="310" r="3.5"/>
+          </g>
+        </svg>
+        <div class="tag tag-1">مخطط معماري معتمد<small>لوحات تنفيذية بمقياس رسم</small></div>
+        <div class="tag tag-2">حصر كميات دقيق<small>توفير يصل إلى 12% من التكلفة</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">خدماتنا</div>
+        <h2>أربع خدمات تغطي رحلة المشروع كاملة</h2>
+        <p>من دراسة الأرض حتى استلام المفتاح، فريق واحد يتابع المشروع دون أن تحتاج إلى التنسيق بين عدة مكاتب.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6"/></svg>
+          </div>
+          <h3>التصميم المعماري</h3>
+          <p>تصميم خارجي وداخلي يراعي الوظيفة والتهوية والإضاءة الطبيعية، مع نماذج ثلاثية الأبعاد تُظهر المشروع قبل التنفيذ.</p>
+        </div>
+        <div class="card">
+          <div class="ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V4h16v16H4zM4 10h16M10 10v10"/></svg>
+          </div>
+          <h3>التصميم الإنشائي</h3>
+          <p>حساب الأحمال والقواعد والأسقف وفق الكود المصري، بمذكرة حسابية ولوحات تفصيلية جاهزة للتنفيذ.</p>
+        </div>
+        <div class="card">
+          <div class="ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l9 4.5v9L12 21 3 16.5v-9L12 3zM3 7.5l9 4.5 9-4.5M12 12v9"/></svg>
+          </div>
+          <h3>الإشراف على التنفيذ</h3>
+          <p>زيارات دورية، ومراجعة العينات والمواد، وتقارير أسبوعية بالصور توضح نسبة الإنجاز وأي ملاحظات فنية.</p>
+        </div>
+        <div class="card">
+          <div class="ico">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>
+          </div>
+          <h3>حصر الكميات والجدوى</h3>
+          <p>حصر كميات تفصيلي بأسعار السوق، ودراسة جدوى أولية توضح التكلفة والعائد المتوقع قبل بدء التنفيذ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">أعمالنا</div>
+        <h2>مشروعات نفّذناها من اللوحة الأولى</h2>
+        <p>نماذج من أعمال المكتب على مدار السنوات الماضية في مجالات سكنية وتجارية وإدارية.</p>
+      </div>
+      <div class="works">
+        <article class="work">
+          <div class="thumb"><span>سكني</span></div>
+          <div class="body">
+            <h3>مجمع سكني — 36 وحدة</h3>
+            <p>تصميم معماري وإنشائي كامل مع حصر كميات، وتوفير 9% من ميزانية التنفيذ بعد مراجعة القطاعات.</p>
+          </div>
+        </article>
+        <article class="work">
+          <div class="thumb"><span>تجاري</span></div>
+          <div class="body">
+            <h3>مبنى إداري — 5 أدوار</h3>
+            <p>تصميم واجهات ونظام واجهات زجاجية مع دراسة إضاءة طبيعية خفّضت استهلاك الكهرباء في الممرات.</p>
+          </div>
+        </article>
+        <article class="work">
+          <div class="thumb"><span>داخلي</span></div>
+          <div class="body">
+            <h3>تشطيب عيادة — 180 م²</h3>
+            <p>توزيع وظيفي للغرف والانتظار مع خامات مقاومة للبكتيريا، وتنفيذ في 45 يومًا دون توقف.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap why">
+      <div>
+        <div class="section-head" style="margin-bottom:32px">
+          <div class="kicker">لماذا نحن</div>
+          <h2>لأن الفرق يظهر في التفاصيل</h2>
+          <p>لا نسلم لوحة ونمضي، بل نبقى مع المشروع حتى يستلم صاحبه ما دفع من أجله.</p>
+        </div>
+        <ul>
+          <li><span class="tick">✓</span><div><b>تسعير واضح من البداية</b><p>عرض سعر مكتوب يشمل عدد اللوحات والزيارات ومواعيد التسليم، دون بنود مخفية.</p></div></li>
+          <li><span class="tick">✓</span><div><b>لوحات تنفيذية لا صور</b><p>كل لوحة تحمل مقاسات وقطاعات وملاحظات تنفيذ تكفي المقاول ليعمل دون سؤال.</p></div></li>
+          <li><span class="tick">✓</span><div><b>تقارير أسبوعية موثقة</b><p>تقرير بالصور ونسبة الإنجاز والملاحظات، يصلك على واتساب أو البريد أيهما تفضل.</p></div></li>
+          <li><span class="tick">✓</span><div><b>مرونة في التعامل</b><p>نعمل بالقطعة أو بالمتر أو بعقد شهري حسب حجم المشروع.</p></div></li>
+        </ul>
+      </div>
+      <div class="quote">
+        <p>«أهم ما في المكتب ليس شكل التصميم، بل أن يكون الرقم الذي يدفعه العميل مطابقًا للرقم الذي بُني عليه القرار».</p>
+        <div class="who">— إدارة المكتب</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">تواصل</div>
+        <h2>احكِ لنا عن مشروعك</h2>
+        <p>أرسل تفاصيل الأرض أو الوحدة، ونرد بعرض مبدئي خلال يوم عمل واحد.</p>
+      </div>
+      <div class="contact-grid">
+        <form onsubmit="event.preventDefault();this.querySelector('.done').style.display='block';">
+          <div class="row">
+            <div><label for="name">الاسم</label><input id="name" name="name" placeholder="اسمك بالكامل" required></div>
+            <div><label for="phone">رقم الهاتف</label><input id="phone" name="phone" type="tel" placeholder="01xxxxxxxxx" required></div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="type">نوع المشروع</label>
+              <select id="type" name="type">
+                <option>سكني</option>
+                <option>تجاري</option>
+                <option>إداري</option>
+                <option>تشطيبات داخلية</option>
+                <option>أخرى</option>
+              </select>
+            </div>
+            <div><label for="area">المساحة (م²)</label><input id="area" name="area" inputmode="numeric" placeholder="مثال: 250"></div>
+          </div>
+          <div><label for="msg">تفاصيل المشروع</label><textarea id="msg" name="msg" placeholder="اكتب وصفًا موجزًا للمشروع والخدمة المطلوبة"></textarea></div>
+          <button class="btn btn-primary" type="submit">إرسال الطلب</button>
+          <p class="done" style="display:none;margin:4px 0 0;color:var(--brand);font-weight:700">تم تسجيل طلبك، وسنتواصل معك قريبًا.</p>
+        </form>
+        <div class="info">
+          <div class="item">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8 9.6a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg></span>
+            <div><b>الهاتف</b><span>0100 000 0000</span></div>
+          </div>
+          <div class="item">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4zM4 7l8 6 8-6"/></svg></span>
+            <div><b>البريد الإلكتروني</b><span>info@albayan-eng.example</span></div>
+          </div>
+          <div class="item">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12A7 7 0 005 10c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <div><b>العنوان</b><span>القاهرة — مدينة نصر، شارع مصطفى النحاس</span></div>
+          </div>
+          <div class="item">
+            <span class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div><b>مواعيد العمل</b><span>السبت – الخميس، 9 صباحًا حتى 6 مساءً</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="color:#fff;margin-bottom:14px"><span class="mark">ب</span><span>مكتب البيان</span></div>
+        <p style="margin:0;max-width:38ch;color:#a9bcc9">
+          مكتب استشارات هندسية يقدم التصميم المعماري والإنشائي والإشراف وحصر الكميات، بمعايير واضحة ومواعيد مُلزمة.
+        </p>
+      </div>
+      <div>
+        <h4>الخدمات</h4>
+        <ul>
+          <li><a href="#services">التصميم المعماري</a></li>
+          <li><a href="#services">التصميم الإنشائي</a></li>
+          <li><a href="#services">الإشراف على التنفيذ</a></li>
+          <li><a href="#services">حصر الكميات</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="#projects">أعمالنا</a></li>
+          <li><a href="#why">لماذا نحن</a></li>
+          <li><a href="#contact">اطلب عرض سعر</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 مكتب البيان للاستشارات الهندسية. جميع الحقوق محفوظة.</span>
+      <span>صفحة نموذجية تجريبية من تصميم محمود عياد.</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
