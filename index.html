@@ -205,7 +205,16 @@
     .works{grid-template-columns:1fr}
     .foot-grid{grid-template-columns:1fr 1fr}
     nav.main{display:none}
-    .menu-toggle{display:block;margin-inline-start:auto}
+    nav.main.open{
+      display:flex;flex-direction:column;gap:0;
+      position:absolute;inset-inline:0;top:76px;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 22px 34px -24px rgba(15,34,51,.55);
+      padding:6px 4% 12px;
+    }
+    nav.main.open a{padding:14px 6px;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink)}
+    nav.main.open a:last-child{border-bottom:0}
+    .menu-toggle{display:block;margin-inline-start:auto;line-height:1}
     header .btn{display:none}
   }
   @media (max-width:560px){
@@ -233,7 +242,7 @@
       <a href="#contact">تواصل معنا</a>
     </nav>
     <a class="btn btn-primary" href="#contact">اطلب استشارة</a>
-    <button class="menu-toggle" aria-label="القائمة" onclick="document.querySelector('nav.main').style.display='flex'">☰</button>
+    <button class="menu-toggle" aria-label="القائمة" aria-expanded="false" onclick="const n=document.querySelector('nav.main');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
   </div>
 </header>
 
